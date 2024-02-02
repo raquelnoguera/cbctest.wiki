@@ -1,1 +1,0 @@
-const t=JSON.parse('{"key":"v-16368f08","path":"/standards.html","title":"Standards","lang":"en-GB","frontmatter":{"lang":"en-GB","title":"Standards","description":"Links to standards used in this Test Specification."},"headers":[],"git":{},"filePathRelative":"standards.md"}');export{t as data};

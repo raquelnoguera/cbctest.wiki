@@ -1,1 +1,0 @@
-const e=JSON.parse('{"key":"v-04eecfcd","path":"/abbreviations.html","title":"Abbreviations","lang":"en-GB","frontmatter":{"lang":"en-GB","title":"Abbreviations","description":"Abbreviations used in this Test Specification."},"headers":[],"git":{},"filePathRelative":"abbreviations.md"}');export{e as data};
