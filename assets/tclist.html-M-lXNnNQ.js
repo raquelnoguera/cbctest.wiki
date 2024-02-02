@@ -1,0 +1,1 @@
+import{_ as s,o as t,c,b as e}from"./app-L1583X24.js";const a={},o=e("h1",{id:"test-cases-for-5g",tabindex:"-1"},[e("a",{class:"header-anchor",href:"#test-cases-for-5g"},[e("span",null,"Test cases for 5G")])],-1),r=[o];function n(_,l){return t(),c("div",null,r)}const i=s(a,[["render",n],["__file","tclist.html.vue"]]);export{i as default};

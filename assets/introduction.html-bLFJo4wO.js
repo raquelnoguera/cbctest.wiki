@@ -1,0 +1,1 @@
+const t=JSON.parse('{"key":"v-52062726","path":"/introduction.html","title":"TS Intro","lang":"en-GB","frontmatter":{"lang":"en-GB","title":"TS Intro","description":"General introduction to the CBC Test Specification."},"headers":[],"git":{},"filePathRelative":"introduction.md"}');export{t as data};

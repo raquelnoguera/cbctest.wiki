@@ -1,0 +1,1 @@
+const e=JSON.parse('{"key":"v-6a8b3b28","path":"/identifiers.html","title":"Identifiers used in the context of Cell Broadcast Service","lang":"en-GB","frontmatter":{"lang":"en-GB","title":"Identifiers used in the context of Cell Broadcast Service","description":"CBS Identifiers."},"headers":[],"git":{},"filePathRelative":"identifiers.md"}');export{e as data};
